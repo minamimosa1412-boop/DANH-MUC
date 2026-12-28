@@ -1,6 +1,6 @@
 {
- "name": "Danh mục cổ phiếu",
- "short_name": "Cổ phiếu",
+ "name": "Phân Tích",
+ "short_name": "Tổ Kiến",
  "start_url": "./",
  "display": "standalone",
  "background_color": "#14263d",
